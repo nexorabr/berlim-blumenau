@@ -1,0 +1,109 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Berlim, Delícias pra você | Blumenau</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Bitter:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--pr:#15110d;--pr2:#241c14;--ou:#d4a24a;--ou2:#e9c677;--ouesc:#7d5612;--cr:#f4ecdc;--cr2:#e9dec6;--m:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.6 Bitter,Georgia,serif;color:var(--pr);background:var(--cr);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,.os{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;font-weight:600;line-height:1.02}
+.w{padding:84px var(--m)}
+.k{font:600 13px/1 Oswald,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--ouesc);margin-bottom:18px;display:block}
+.dk{background:var(--pr);color:var(--cr)}.dk .k{color:var(--ou)}
+h2{font-size:clamp(38px,9vw,76px);margin-bottom:22px;max-width:14ch}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ou);color:var(--pr);font:600 16px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-radius:2px}
+.b2{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:2px solid var(--pr);font:600 14px Oswald,sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;border-radius:2px}
+.b2:hover{background:var(--pr);color:var(--ou2)}
+nav{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:10px var(--m);background:var(--pr);color:var(--ou2);border-bottom:1px solid #3a2d1c}
+nav .os{font-size:24px;letter-spacing:.06em}nav .b{min-height:42px;padding:0 16px;font-size:13px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);background:var(--pr);color:var(--cr)}
+.hero .pic{aspect-ratio:1/1.05;overflow:hidden}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:44px var(--m) 60px}
+.hero h1{font-size:clamp(50px,14vw,120px);color:var(--ou2);margin-bottom:20px}
+.hero p{max-width:34ch;font-size:19px;margin-bottom:30px;color:#e7dcc3}
+.faixa{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#3a2d1c;color:var(--cr)}
+.faixa div{background:var(--pr2);padding:26px var(--m)}
+.faixa b{display:block;font:600 44px/1 Oswald,sans-serif;color:var(--ou2)}.faixa span{font-size:14px}
+.vit{display:grid;gap:56px;margin-top:40px}
+.it .pic{aspect-ratio:4/3.4}.it .pic img{width:100%;height:100%;object-fit:cover}
+.it .tx{padding-top:20px}.it .n{font:600 14px Oswald;letter-spacing:.2em;color:var(--ouesc)}
+.it h3{font-size:clamp(30px,7vw,44px);margin:6px 0 10px}.it p{margin-bottom:18px;max-width:38ch}
+.frase{font:600 clamp(30px,7.4vw,64px)/1.08 Oswald,sans-serif;text-transform:uppercase;max-width:20ch}
+.casa{display:grid;gap:36px;margin-top:36px}
+.casa .pic{aspect-ratio:4/5}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa p{max-width:44ch;margin-bottom:16px;font-size:18px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:30px}
+.gal div{aspect-ratio:1/1;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .g0,.gal .g1,.gal .g2,.gal .g5{grid-column:span 2;aspect-ratio:16/9}
+.dep{margin-top:26px;max-width:30ch;font:italic 400 clamp(26px,6vw,40px)/1.3 Bitter,serif;color:var(--cr)}
+.dep+p{margin-top:20px;font:600 14px Oswald;letter-spacing:.18em;text-transform:uppercase;color:var(--ou)}
+[data-pedido]{margin-top:30px;max-width:620px}
+fieldset{border:0;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+legend{font:600 22px Oswald;text-transform:uppercase;margin-bottom:14px}
+fieldset label{display:flex;align-items:center;padding:12px 16px;border:2px solid var(--pr);font-weight:600;background:transparent}
+label:has(input[type=checkbox]:checked){background:var(--pr);color:var(--ou2)}
+label:has(:focus-visible){outline:3px solid var(--ou);outline-offset:2px}
+[data-pedido]>label{display:block;font-weight:600;margin-bottom:8px}
+[data-pedido] input[type=text]{padding:0 14px;border:2px solid var(--pr);background:#fff9ec;font-family:inherit;border-radius:0}
+[data-msg]{margin:18px 0;padding:16px;background:var(--cr2);border-left:5px solid var(--ou);font-size:16px}
+.duv{max-width:760px;margin-top:26px}
+details{border-top:2px solid var(--pr)}details:last-child{border-bottom:2px solid var(--pr)}
+summary{font:600 20px Oswald;text-transform:uppercase;padding:10px 0}details p{padding:0 0 20px;max-width:56ch}
+.hor{display:grid;gap:36px;margin-top:26px}
+.hor table{border-collapse:collapse;width:100%;max-width:440px;font-size:18px}.hor td{padding:12px 0;border-bottom:1px solid #4a3a25}.hor td:last-child{text-align:right;color:var(--ou2)}
+.hor address{font-style:normal;font-size:20px;margin-bottom:22px}
+footer{background:#0c0a07;color:#a99b80;padding:30px var(--m) 110px;font-size:14px}
+.fixo{position:fixed;left:16px;right:16px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s}.fixo.on{transform:none}.fixo .b{width:100%;box-shadow:0 8px 24px #0008}
+@media(min-width:900px){
+ .hero{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:calc(100vh - 62px)}.hero .pic{order:2;aspect-ratio:auto}.hero .tx{align-self:center;padding:60px var(--m)}
+ .faixa{grid-template-columns:repeat(4,1fr)}
+ .vit{grid-template-columns:1fr 1fr;gap:64px 40px}
+ .casa{grid-template-columns:1fr 1fr;align-items:center}
+ .gal{grid-template-columns:repeat(3,1fr)}.gal .g0,.gal .g1,.gal .g2,.gal .g5{grid-column:span 1;aspect-ratio:1/1}
+ .hor{grid-template-columns:1fr 1fr}
+ .fixo{display:none}
+}
+</style></head><body>
+<nav><span class="os">Berlim</span><a data-btn data-botao-topo class="b" href="#pedido">Fazer pedido</a></nav>
+<header class="hero"><div class="pic"><img src="img/bolo-topo.jpg" alt="Bolo de chocolate com calda dourada"></div>
+<div class="tx"><span class="k" data-abre="0" style="color:var(--ou)">Blumenau, Centro</span><h1 data-abre="1">Delícias pra você</h1>
+<p data-abre="2">Doces, salgados, bolos e prato feito na R. XV de Novembro. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div data-abre="3" data-cta-topo><a data-btn class="b" href="#pedido">Monte seu pedido</a></div></div></header>
+<section class="faixa"><div><b>4,6</b><span>nota no Google</span></div><div><b>85</b><span>avaliações no Google</span></div><div><b>7h</b><span>abre de segunda a sexta</span></div><div><b>XV</b><span>R. XV de Novembro, 434</span></div></section>
+<section class="w" id="vitrine"><span class="k">A vitrine</span><h2>O que sai do balcão</h2><div class="vit">
+<article class="it" data-entra="foto"><div class="pic"><img src="img/rosquinhas.jpg" alt="Doces de vitrine" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Doces de vitrine</h3><p>Rosquinhas douradas, para o café da tarde ou para levar uma caixa.</p><a data-btn class="b2" href="https://wa.me/5547988636300?text=Oi%2C%20Berlim%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20doces%20de%20vitrine." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/bolo-topo.jpg" alt="Bolo de chocolate com calda" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Bolo de chocolate com calda</h3><p>Cobertura de chocolate e calda dourada. Para o aniversário ou para a mesa de domingo.</p><a data-btn class="b2" href="https://wa.me/5547988636300?text=Oi%2C%20Berlim%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20bolo%20de%20chocolate%20com%20calda." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/coxinhas.jpg" alt="Salgados" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Salgados</h3><p>Coxinhas e outros salgados saindo da vitrine. Para o lanche rápido do meio da manhã.</p><a data-btn class="b2" href="https://wa.me/5547988636300?text=Oi%2C%20Berlim%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20salgados." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/chocolate.jpg" alt="Bolos de vitrine" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Bolos de vitrine</h3><p>Fatias de bolo de chocolate para acompanhar o café.</p><a data-btn class="b2" href="https://wa.me/5547988636300?text=Oi%2C%20Berlim%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20bolos%20de%20vitrine." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/docinhos.jpg" alt="Docinhos" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>Docinhos</h3><p>Docinhos coloridos para fechar o almoço ou presentear.</p><a data-btn class="b2" href="https://wa.me/5547988636300?text=Oi%2C%20Berlim%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20docinhos." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/prato.jpg" alt="Prato feito" loading="lazy"></div><div class="tx"><span class="n">06</span><h3>Prato feito</h3><p>Arroz, frango grelhado, batata frita, salada e farofa. O almoço de dia de semana.</p><a data-btn class="b2" href="https://wa.me/5547988636300?text=Oi%2C%20Berlim%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20prato%20feito." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></section>
+<section class="w dk"><span class="k">A casa</span><p class="frase" data-palavras>Café, bolo e almoço no centro de Blumenau, com mesa para sentar e vitrine para levar.</p></section>
+<section class="w"><span class="k">Venha conhecer</span><h2>Entre pela R. XV</h2><div class="casa"><div data-entra="foto"><div class="pic"><img src="img/entrada.jpg" alt="Entrada da Berlim" loading="lazy"></div></div>
+<div><p>A Berlim fica no Centro, na R. XV de Novembro, 434. Tem mesas para o café, balcão com a vitrine e o prato feito do almoço.</p><p>Chegou na porta, é só entrar: o tapete preto e dourado marca o lugar.</p><a data-btn class="b2" href="#horario">Ver horário e endereço</a></div></div>
+<div class="gal"><div class="g0"><img src="img/entrada.jpg" alt="" loading="lazy"></div><div class="g1"><img src="img/vitrine.jpg" alt="" loading="lazy"></div><div class="g2"><img src="img/balcao.jpg" alt="" loading="lazy"></div><div class="g3"><img src="img/bolo-topo.jpg" alt="" loading="lazy"></div><div class="g4"><img src="img/coxinhas.jpg" alt="" loading="lazy"></div><div class="g5"><img src="img/prato.jpg" alt="" loading="lazy"></div></div></section>
+<section class="w dk"><span class="k">Quem foi</span><h2>Palavra de cliente</h2><blockquote class="dep" data-entra="sobe">“Muito bom! Recomendo o spaetzler prato típico muito gostoso... Mas tem várias opções! Tudo muito bem feito, bons preços além do atendimento que top demais!”</blockquote><p>Sarai A., 5 estrelas no Google</p></section>
+<section class="w" id="pedido"><span class="k">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5547988636300" data-oi="Oi, Berlim! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Escolha os itens</legend>
+<label><input type="checkbox" value="doces de vitrine">Doces de vitrine</label><label><input type="checkbox" value="bolo de chocolate">Bolo de chocolate</label><label><input type="checkbox" value="salgados">Salgados</label><label><input type="checkbox" value="docinhos">Docinhos</label><label><input type="checkbox" value="prato feito">Prato feito</label><label><input type="checkbox" value="café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Berlim! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="b" href="https://wa.me/5547988636300" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w" style="background:var(--cr2)"><span class="k">Dúvidas</span><h2>Antes de pedir</h2><div class="duv">
+<details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar: a mensagem já vai pronta para o WhatsApp da Berlim.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores você confirma direto no WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a sexta, das 7h às 18h. Sábado, das 7h às 14h. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. XV de Novembro, 434, Centro, Blumenau, SC.</p></details>
+<details><summary>Tem almoço?</summary><p>Tem prato feito. Pergunte no WhatsApp o que está saindo hoje.</p></details></div></section>
+<section class="w dk" id="horario"><span class="k">Horário e endereço</span><h2>Passe por aqui</h2><div class="hor"><div><address>R. XV de Novembro, 434<br>Centro, Blumenau, SC<br>89010-000</address><a data-btn class="b" href="https://wa.me/5547988636300" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<table><tr><td>Segunda a sexta</td><td>07:00 – 18:00</td></tr><tr><td>Sábado</td><td>07:00 – 14:00</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div></section>
+<footer>Berlim, Delícias pra você · Blumenau, SC · Nota 4,6 no Google (85 avaliações)</footer>
+<div class="fixo" id="fx"><a data-btn class="b" href="#pedido">Fazer pedido</a></div>
+<script>addEventListener("scroll",()=>document.getElementById("fx").classList.toggle("on",scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
